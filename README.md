@@ -42,6 +42,12 @@ docker compose ps
 
 The dashboard listens on container port 8088. It is not published on the Docker host. The bridge has no password authentication; allow only trusted client CIDRs and do not forward this port to the Internet.
 
+## CPU limit observed on the Raspberry Pi
+
+All 75 running BTC miner containers inspected on the Raspberry Pi host have Docker `NanoCpus=25000000`. That is a hard ceiling of `0.025` CPU, or **2.5% of one logical CPU core per container** (25 ms of CPU time per 1-second period). It is a maximum, not a reserved share.
+
+This repository's Compose example does not currently apply that limit automatically. To reproduce it for this service, add `cpus: 0.025` under `services.miner` before deployment.
+
 ## Persistent data and privacy
 
 The named `miner-data` volume stores endpoint, worker, and autostart settings. Keep it local and never commit or copy it into a repository. The example dashboard address uses the documentation-only `192.0.2.1`; replace it with your own endpoint in the UI.
