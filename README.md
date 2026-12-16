@@ -4,6 +4,12 @@ Reproducible single-container packaging for the experimental Stratum V2 CPU mine
 
 The source image was `btcminer-sv2:0.1.1-7-arm64` (`linux/arm64`). This repository keeps the application/package and deployment recipe, not the live instance: no container volume, pool/worker settings, container or host addresses, network/VLAN configuration, logs, or full image archive are included.
 
+## Related deployments
+
+- [BTC Miner x86_64 Container](https://github.com/svensons001/BTCMiner-x86_64-Container) — single-service Docker deployment for amd64.
+- [Shield BTC Miner Container](https://github.com/svensons001/Shield-BTC-Miner-Container) — ARM64 Docker deployment for the NVIDIA SHIELD TV.
+- [Proxmox BTC Miner LXC Helper](https://github.com/svensons001/proxmox-btcminer-helper) — native Ubuntu LXC alternative; it does not install Docker.
+
 ## Included
 
 - ARM64 Debian package `artifacts/btcminer-sv2_0.1.1-7_arm64.deb`
