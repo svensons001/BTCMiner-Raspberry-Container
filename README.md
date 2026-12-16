@@ -1,5 +1,7 @@
 # BTC Miner Raspberry Pi Container
 
+> **Experimental software:** This repository packages an experimental BTC mining project for testing and development. It is not production-ready.
+
 Reproducible single-container packaging for the experimental Stratum V2 CPU miner, reconstructed from the first running ARM64 Docker container inspected on one of our Raspberry Pi hosts.
 
 The source image was `btcminer-sv2:0.1.1-7-arm64` (`linux/arm64`). This repository keeps the application/package and deployment recipe, not the live instance: no container volume, pool/worker settings, container or host addresses, network/VLAN configuration, logs, or full image archive are included.
