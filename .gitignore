@@ -1,0 +1,7 @@
+.env
+*.log
+settings.json
+*.tar
+*.tar.gz
+*.tgz
+.DS_Store
