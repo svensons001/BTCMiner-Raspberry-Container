@@ -11,7 +11,7 @@ The source image was `btcminer-sv2:0.1.1-7-arm64` (`linux/arm64`). This reposito
 - ARM64 Debian package `artifacts/btcminer-sv2_0.1.1-7_arm64.deb`
 - Dockerfile and single-service Compose deployment
 - Entrypoint, dashboard page, and LAN telemetry/control bridge
-- Scoped MIT license for the original deployment and dashboard files
+- Scoped PolyForm Noncommercial License 1.0.0 for the original deployment and dashboard files
 - Separate third-party attribution for the miner package
 
 The Debian package was extracted from the ARM64 image. Its non-executable documentation examples, UI default placeholder, and maintainer contact were sanitized before bundling. Miner executables and the remaining package payload are unchanged. The packaged miner's SHA-256 is `c62f0b7ed8d2b587e9cdf76e7a869b2e2f54e0b6622ee92299978a4e1e52d74a`; the sanitized Debian artifact's SHA-256 is:
@@ -58,4 +58,4 @@ No credentials, live environment values, private addresses, runtime settings, lo
 
 ## License
 
-The root [MIT license](LICENSE) applies only to original deployment and dashboard files authored for this project by Sven Hotzkow, to the extent those rights are held by him. It does not relicense the included miner package or other third-party files. The package's embedded MIT notice identifies its own copyright holder; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The root [PolyForm Noncommercial License 1.0.0](LICENSE) applies only to original deployment and dashboard files authored for this project by Sven Hotzkow, to the extent those rights are held by him. It does not relicense the included miner package or other third-party files. The package's embedded MIT notice identifies its own copyright holder; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
